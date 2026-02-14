@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #000;
+    font-family: "poppins", sans-serif;
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    overflow: hidden;
+    background-color: #f5d5e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+section {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 10;
+}
+
+.container {
+    background-color: #f0c8d8;
+    border: 3px solid #333;
+    border-radius: 10px;
+    padding: 40px;
+    width: 500px;
+    text-align: center;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 10;
+}
+
+.image-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.actual-img {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.gif {
+    width: 280px;
+    height: auto;
+}
+
+.text-one {
+    width: 100%;
+}
+
+.text-one p {
+    font-size: 1.4rem;
+    text-align: center;
+    color: #333;
+    font-weight: 500;
+}
+
+.yes-one {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+    justify-content: center;
+    position: relative;
+    z-index: 10;
+}
+
+.yes, .no {
+    padding: 15px 50px;
+    font-size: 1.3rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff6b9d;
+    color: #333;
+    cursor: pointer;
+    font-family: "poppins", sans-serif;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.yes:hover, .no:hover {
+    background-color: #ff5588;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+a {
+    text-decoration: none;
+    font-family: 'Allura', Serif; 
+    font-size: 7vh; 
+}
+
+.boton-final {
+    color: white;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.balloons-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.balloon {
+    position: absolute;
+    bottom: -50px;
+    width: 60px;
+    height: 80px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    animation: float linear infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) translateX(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100vh) translateX(20px);
+        opacity: 0;
+    }
+}
+
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    display: none;
+}
+
